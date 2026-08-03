@@ -2,6 +2,9 @@
 
 - Create React App
 - configured TailwindCSS
+- Header
+- Login form
+- Sign Up form
 
 # Features
 
