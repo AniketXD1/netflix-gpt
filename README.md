@@ -29,6 +29,12 @@
 - Update Store With trailer video data
 - Embedded the youtube video and make it autoPlay & mute
 - Tailwind classes to make main container look awesome
+- Build Secondary component
+- Build Movie list
+- build Movie Card
+- TMDB Image CDN URL
+- Made the Browsre page amazing with Tailwind css
+- usePopularMovies custom hook
 
 # Features
 
