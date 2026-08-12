@@ -38,6 +38,15 @@
 - GPT search Page
 - GPT search bar
 - (BONUS)multi-language feature in our app
+- Get Open AI Key
+- Gemini Search API Call
+- Fetched geminiMovieSuggestions from TMDB
+- created gptSlice added data
+- Resused MovieList component to make movie suggestion container
+- Memoization
+- Added .env file
+- Adding .env file to gitignore
+- Made our Site Responsive
 
 # Features
 
